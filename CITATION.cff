@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you reference these technical articles or empirical results, please cite Adaption using the canonical URLs at adaptionlabs.ai."
+title: "Adaption Technical Articles and Evaluation Notes"
+authors:
+  - name: "Adaption"
+url: "https://adaptionlabs.ai"
+date-released: "2026-12-18"
+license: CC0-1.0
